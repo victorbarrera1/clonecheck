@@ -1,0 +1,14 @@
+name: Feature request
+description: A new place to find setup steps, a new hint, or a new output.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What breaks on a fresh clone that clonecheck doesn't catch?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you would like clonecheck to do
